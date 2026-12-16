@@ -1,0 +1,10 @@
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+# 78 MB, above comfortable repo size; regenerate with `python run_pipeline.py train`
+models/random_forest.joblib
